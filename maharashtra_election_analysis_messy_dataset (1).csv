@@ -1,0 +1,148 @@
+state,election_year,constituency,district,candidate_name,party,alliance,candidate_rank,votes,vote_share_pct,total_electors,turnout_pct,reserved_seat
+Maharashtra,2019,Vandre West,Mumbai Suburban,Candidate 04-3,MNS,Other,3,11940.0,7.42,274581,58.64,General
+Maharashtra,2024,Nashik West,Nashik,Candidate 18-2,BJP,Mahayuti,2,77919.0,33.23,367066,63.88,General
+Maharashtra,2019,Hadapsar,Pune,Candidate 13-2,SHS,Mahayuti,2, 98540 ,40.38,279029,66.74,General
+Maharashtra,2019,Pune Cantonment,Pune,Candidate 11-3,VBA,Other,3,12544.0,8.07,271395,57.3,General
+Maharashtra,2024,Kalyan West,Thane,Candidate 09-3,IND,Other,3,18579.0,11.62,293871,54.41,General
+Maharashtra,2024,Kothrud,Pune,Candidate 12-3,IND,Other,3,31815.0,16.4,296347,65.45,General
+Maharashtra,2024,Karvir,Kolhapur,Candidate 21-1,SHS,Mahayuti,1,51523.0,49.06,189404,55.45,General
+Maharashtra,2024,Nagpur Central,Nagpur,Candidate 16-2,NCP(SP),MVA,2,62899.0,37.35,-25000,58.44,General
+Maharashtra,2019,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-2,BJP,Mahayuti,2,93983.0,36.89,381998,66.69,General
+Maharashtra,2024,Dahisar,Mumbai Suburban,Candidate 02-2,NCP,Mahayuti,2,51964.0,41.92,200242,61.9,General
+Maharashtra,2019,Nagpur South West,Nagpur,Candidate 15-2 ,IND,Other,3,12034.0,9.68,196631,63.23,General
+Maharashtra,2024,Sangli,Sangli,Candidate 22-1,NCP,Mahayuti,1,57650.0,50.64,221251,51.45,General
+Maharashtra,2019,Shivajinagar,Pune,Candidate 14-3,VBA,Other,3,20591.0,12.37,328084,50.75,General
+Maharashtra,2024,Kothrud,Pune,Candidate 12-2,BJP,Mahayuti,2,59318.0,30.58,296347,65.45,General
+Maharashtra,2024,Pune Cantonment,Pune,Candidate 11-3,VBA,Other,3,16872.0,13.69,243457,50.61,General
+Maharashtra,2024,Hadapsar,Pune,Candidate 13-2,SHS,Mahayuti,2,65329.0, 32.8 ,384782,48.9,General
+Maharashtra,2024,Karvir,Kolhapur,Candidate 21-3,IND,Other,3,11237.0,10.7,189404,55.45,General
+Maharashtra,2019,Wardha,Wardha,Candidate 17-2,INC,MVA,2,82427.0,39.58,388459,53.61,ST
+Maharashtra,2019,Nashik West,Nashik,Candidate 18-1,NCP(SP),MVA,1,109577.0,47.75,359214,63.89,General
+Maharashtra,2024,Vandre West,Mumbai Suburban,Candidate 04-2,NCP(SP),MVA,2,55442.0,33.47,331087,50.03,General
+Maharashtra,2019,Hadapsar,Pune,Candidate 13-1,BJP,Mahayuti,1,96164.0,51.64,279029,66.74,General
+Maharashtra,2019,Sangli,Sangli,Candidate 22-3,MNS,Other,3,11425.0,8.54,211985,63.13,General
+Maharashtra,2019,Satara,Satara,Candidate 23-1,SS(UBT),MVA,1,89311.0,50.94,"2,85,000",69.81,General
+Maharashtra,2024,Mira Bhayandar,Thane,Candidate 08-3,VBA,Other,3,13164.0,11.94,184788,59.68,General
+MH,2024,Nagpur South West,Nagpur,Candidate 15-2,SS(UBT),MVA,2,56558.0,33.63,310590,54.14,General
+Maharashtra,2024,Sangli,Sangli,Candidate 22-3,MNS,Other,3,10349.0,9.09,221251,51.45,General
+Maharashtra,2019,Shivajinagar,Pune,Candidate 14-2,NCP,Mahayuti,2,60163.0,36.13,328084,50.75,General
+Maharashtra,2019,Nagpur Central,Nagpur,Candidate 16-1,NCP,Mahayuti,1,87527.0,52.72,340649,48.74,General
+Maharashtra,2024,Dahisar,Mumbai Suburban,Candidate 02-3,VBA,Other,3,18097.0,14.6,200242,61.9,General
+Maharashtra,2019,Mira Bhayandar,Thane,Candidate 08-2,B.J.P.,Mahayuti,2,42014.0,39.78,189198,55.82,General
+Maharashtra,2024,Vandre West,Mumbai Suburban,Candidate 04-1,NCP,Mahayuti,1,88611.0,53.5,331087,50.03,General
+Maharashtra,2019,Bhiwandi West,Thane,Candidate 10-2,NCP(SP),MVA,2,46970.0,33.33,207283,67.98,General
+Maharashtra,2024,Karvir,Kolhapur,Candidate 21-2,SS(UBT),MVA,2,42259.0,40.24,189404,55.45,General
+Maharashtra,2024,Nashik West,Nashik,Candidate 18-1,NCP(SP),MVA,1,119520.0,50.97,367066,63.88,General
+Maharashtra,2024,Bhiwandi West,Thane,Candidate 10-2,NCP(SP),MVA,2,55443.0,40.89,279432,48.52,General
+Maharashtra,2019,Dahisar,Mumbai Suburban,Candidate 02-3,VBA,Other,3,17629.0,7.21,342530,71.41,general
+Maharashtra,2019,Dharavi,Mumbai City,Candidate 06-3,IND,Other,3,28580.0,11.63,353802,69.43,SC
+Maharashtra,2024,Thane,Thane,Candidate 07-2,SHS,Mahayuti,2,73007.0,42.51,241898,71.01,General
+Maharashtra,2024,Colaba,Mumbai City,Candidate 05-2,INC,MVA,2,48656.0,43.06,219527,51.47,General
+Maharashtra,2024,Borivali,Mumbai Suburban,Candidate 01-3,MNS,Other,3,14325.0,-3.2,196643,69.66,General
+Maharashtra,2024,Kolhapur North,Kolhapur,Candidate 20-2,NCP,Mahayuti,2,47406.0,,235116,51.68,SC
+Maharashtra,2024,Nagpur South West,Nagpur,Candidate 15-1,SHS,Mahayuti,1,100248.0,59.61,310590,54.14,General
+Maharashtra,2024,Nagpur Central,Nagpur,Candidate 16-1,NCP,Mahayuti,1,84045.0,49.91,288161,58.44,General
+Maharashtra,2019,Nashik West,Nashik,Candidate 18-2,BJP,Mahayuti,2,90099.0,39.26,359214,63.89,General
+Maharashtra,2019,Karvir,Kolhapur,Candidate 21-3,IND,Other,3,24684.0,10.12,376990,64.71,General
+Maharashtra,2019,Nagpur Central,Nagpur,Candidate 16-2,NCP(SP),MVA,2,59161.0,35.63,340649,48.74,General
+Maharashtra,2024,Nashik East,Nashik,Candidate 19-1,BJP,Mahayuti,1,89763.0,49.02,259798,70.48,General
+Maharashtra,2019,Bhiwandi West,Thane,Candidate 10-3,MNS,Other,3,21533.0,15.28,207283,67.98,General
+Maharashtra,2019, Borivali ,Mumbai Suburban,Candidate 02-1,INC,MVA,1,128140.0,52.38,342530,71.41,General
+Maharashtra,2019,Shivajinagar,Pune,Candidate 14-1,INC,MVA,1,85743.0,51.5,328084,50.75,General
+Maharashtra,2019,Colaba,Mumbai City,Candidate 05-2,INC,MVA,2,74912.0,32.92,360241,63.16,General
+Maharashtra,2024,Thane,Thane,Candidate 07-1,BJP,Mahayuti,1,86657.0,50.45,241898,61.4%,General
+Maharashtra,2024,Kalyan West,,Candidate 09-2,SS(UBT),MVA,2,62864.0,39.32,293871,54.41,General
+Maharashtra,2024,Andheri East,Mumbai Suburban,Candidate 03-3,IND,Other,3,21651.0,13.08,283480,58.37,General
+Maharashtra,2019,Nashik East,Nashik,Candidate 19-1,BJP,Mahayuti,1,97847.0,54.48,265929,67.54,General
+Maharashtra,2019,Kalyan West,Thane,Candidate 09-3,IND,Other,3,18996.0,11.53,277217,59.42,General
+Maharashtra,2019,Andheri East,Mumbai Suburban,,IND,Other,3,28359.0,13.99,356347,56.9,General
+Maharashtra,2019,Nagpur South West,Nagpur,Candidate 15-2,SS(UBT),MVA,2,48306.0,38.85,196631,63.23,General
+Maharashtra,2024,Colaba,Mumbai City,Candidate 05-1,SS(UBT),MVA,1,54333.0,48.09,219527,51.47,General
+Maharashtra,2024,Kothrud,Pune,Candidate 12-1,NCP(SP),MVA,1,102818.0,53.01,296347,65.45,General
+Maharashtra,2024,Dharavi,Mumbai City,Candidate 06-2,BJP,Mahayuti,2,61804.0,35.32,249270,70.2,SC
+Maharashtra,2019,Kolhapur North,Kolhapur,Candidate 20-3,VBA,Other,3,22087.0,12.74,265341,65.34,SC
+Maharashtra,2019,Dharavi,Mumbai City,Candidate 06-1,NCP(SP),MVA,1,135691.0,55.23,353802,69.43,SC
+Maharashtra,2019,Karvir,Kolhapur,Candidate 21-1,SHS,Mahayuti,1,127025.0,52.07,376990,64.71,General
+Maharashtra,2024,Wardha,Wardha,Candidate 17-3,VBA,Other,3,37561.0,15.13,357584,69.44,ST
+Maharashtra,2019,Thane,Thane,Candidate 07-3,MNS,Other,3,22986.0,15.62,284536,51.7,General
+Maharashtra,2019,Colaba,Mumbai City,Candidate 05-3,VBA,Other,3,"1,24,560",16.35,360241,63.16,General
+Maharashtra,2024,Andheri East,Mumbai Suburban,Candidate 03-2,SS(UBT),MVA,2,61373.0,37.09,283480,58.37,General
+Maharashtra,2024,Shivajinagar,Pune,Candidate 14-1,INC,MVA,1,71630.0,46.54,228344,67.4,General
+Maharashtra,2019,Colaba,Mumbai City,Candidate 05-1,SS(UBT),MVA,1,115405.0,50.72,360241,63.16,General
+Maharashtra,2024,Pune Cantonment,Pune,Candidate 11-1,SS(UBT),MVA,1,64629.0,52.46,243457,50.61,General
+Maharashtra,2019,Nagpur Central,Nagpur,Candidate 16-3,Congress,Other,3,19341.0,11.65,340649,48.74,General
+Maharashtra,2019,Kolhapur North,Kolhapur,Candidate 20-2,NCP,Mahayuti,2,59785.0,34.49,265341,65.34,SC
+Maharashtra,2024,Wardha,Wardha,Candidate 17-2,INC,MVA,2,85951.0,34.61,357584,69.44,ST
+Maharashtra,2024,Satara,Satara,Candidate 23-2,INC,MVA,2,36631.0,39.14,183771,50.92,General
+Maharashtra,2019,Thane,Thane,Candidate 07-1,BJP,Mahayuti,1,69801.0,47.45,284536,108.5,General
+Maharashtra,2019,Wardha,Wardha,Candidate 17-3,VBA,Other,3,22825.0,10.96,388459,53.61,ST
+Maharashtra,2019,Borivali,Mumbai Suburban,Candidate 01-3,MNS,Other,3,7942.0,6.83,198742,58.53,General
+Maharashtra,2024,Chhatrapati Sambhajinagar west,Thane,Candidate 10-3,MNS,Other,3,9685.0,7.14,279432,48.52,General
+Maharashtra,2024,Nagpur South West,Nagpur,Candidate 15-3,IND,Other,3,11355.0,6.75,310590,54.14,General
+Maharashtra,2019,Kolhapur North,Kolhapur,Candidate 20-1,INC,MVA,1,91491.0,52.77,265341,65.34,SC
+Maharashtra,2019,Pune Cantonment,Pune,Candidate 11-1,SS(UBT),MVA,1,76544.0,49.22,271395,57.3,General
+Maharashtra,2019,Kothrud,Pune,Candidate 12-1,NCP(SP),MVA,1,78898.0,42.82,349000,52.8,General
+Maharashtra,2024,Colaba,Mumbai City,Candidate 05-3,VBA,Other,3,9996.0,8.85,219527,51.47,General
+Maharashtra,2024,Shivajinagar,Pune,Candidate 14-3,VBA,Other,3,14364.0,9.33,228344,67.4,General
+Maharashtra,2019,Bhiwandi West,Thane,Candidate 10-1,NCP,Mahayuti,1,72415.0,51.39,207283,67.98,General
+Maharashtra,2024,Kolhapur North,Kolhapur,Candidate 20-1,INC,MVA,1,54226.0,44.63,235116,51.68,SC
+Maharashtra,2024,Hadapsar,Pune,Candidate 13-1,BJP,Mahayuti,1,93689.0,49.79,384782,48.9,General
+Maharashtra,2024,Mira Bhayandar,Thane,Candidate 08-2,NCP,Mahayuti,2,45684.0,41.43,184788,59.68,General
+Maharashtra,2019,Mira Bhayandar,Thane,Candidate 08-1,INC,MVA,1,54281.0,51.4,189198,55.82,General
+Maharashtra,2024,Kalyan West,Thane,Candidate 09-1,SHS,Mahayuti,1,78443.0,49.06,293871,54.41,General
+Maharashtra,2019,Andheri East,Mumbai Suburban,Candidate 03-2,SS(UBT),MVA,2,71543.0,35.28,356347,56.9,General
+Maharashtra,2024,Wardha,Wardha,Candidate 17-1,SS(UBT),MVA,1,124802.0,50.26,357584,69.44,ST
+Maharashtra,2019,Andheri East,Mumbai Suburban,Candidate 03-2,SS(UBT),MVA,2,71543.0,35.28,356347,56.9,General
+Maharashtra,2019,Kothrud,Pune,Candidate 12-3,IND,Other,3,26181.0,14.21,349000,52.8,General
+Maharashtra,2019,Vandre West,mumbai suburban,Candidate 04-2,NCP(SP),MVA,2,68215.0,42.36,274581,58.64,General
+Maharashtra,2024,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-1,NCP(SP),MVA,1,84684.0,49.77,322308,52.79,General
+Maharashtra,2019,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-3,IND,Other,3,23532.0,9.24,381998,66.69,General
+Maharashtra,2024,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-3,IND,Other,3,22682.0,13.33,322308,52.79,General
+Maharashtra,2024,Nashik East,Nashik,Candidate 19-3,MNS,Other,3,31137.0,17.0,259798,70.48,General
+Maharashtra,2024,Mira Bhayandar,Thane,Candidate 08-1,INC,MVA,1,51431.0,46.64,184788,59.68,General
+Maharashtra,2019,Pune Cantonment,Pune,Candidate 11-2,INC,MVA,2,,42.71,271395,57.3,General
+Maharashtra,2019,Dharavi,Mumbai City,Candidate 06-2,BJP,Mahayuti,2,81390.0,33.13,353802,69.43,SC
+Maharashtra,2024,Nagpur Central,Nagpur,Candidate 16-3,MNS,Other,3,21463.0,12.74,288161,58.44,General
+Maharashtra,2019,Borivali,Mumbai Suburban,Candidate 01-2,SHS,Mahayuti,2,45535.0,39.14,198742,58.53,General
+Maharashtra,2019,Wardha,Wardha,Candidate 17-1,SS(UBT),MVA,1,103016.0,49.46,388459,53.61,ST
+Maharashtra,2024,Vandre West,Mumbai Suburban,Candidate 04-3,MNS,MahaYuti ,3,21576.0,13.03,331087,50.03,General
+Maharashtra,2024,Satara,Satara,Candidate 23-3,VBA,Other,3,11639.0,12.44,183771,50.92,General
+Maharashtra,2019,Andheri East,Mumbai Suburban,Candidate 03-2,SS(UBT),MVA,2,71543.0,35.28,356347,56.9,General
+Maharashtra,2024,Bhiwandi West,Thane,Candidate 10-1,NCP,Mahayuti,1,70447.0,51.96,279432,48.52,General
+Maharashtra,2024,Dharavi,Mumbai City,Candidate 06-1,NCP(SP),MVA,1,90341.0,51.63,249270,70.2,SC
+Maharashtra,2019,Vandre West,Mumbai Suburban,Candidate 04-1,NCP,Mahayuti,1,80862.0,50.22,274581,58.64,General
+Maharashtra,2024,Satara,Satara,Candidate 23-1,SS(UBT),MVA,1,45312.0,48.42,183771,50.92,General
+Maharashtra,2019,Dahisar,Mumbai Suburban,Candidate 02-2,NCP,Mahayuti,2,98847.0,40.41,342530,71.41,General
+Maharashtra,2019,Hadapsar,Pune,Candidate 13-3,MNS,Other,3,14852.0,7.98,279029,66.74,General
+Maharashtra,2024,Andheri East,Mumbai Suburban,Candidate 03-1,SHS,Mahayuti,1,82442.0,49.82,283480,58.37,General
+Maharashtra,2024,Borivali,Mumbai Suburban,Candidate 01-2,SHS,Mahayuti,2,49110.0,35.85,196643,69.66,General
+Maharashtra,2024,Nashik West,Nashik,Candidate 18-3,IND,Other,0,37040.0,15.8,367066,63.88,General
+Maharashtra,2019,Kothrud,Pune,Candidate 12-2,BJP,Mahayuti,2,79183.0,42.97,349000,52.8,General
+Maharashtra,2019,Sangli,Sangli,Candidate 22-2,NCP(SP),MVA,2,48324.0,36.11,211985,63.13,General
+Maharashtra,2019,Karvir,Kolhapur,Candidate 21-2,SS(UBT),MVA,2,92246.0,37.81,376990,64.71,General
+Maharashtra,2024,Shivajinagar,Pune,Candidate 14-2,NCP,,2,67903.0,44.12,228344,67.4,General
+Maharashtra,2019,Nashik West,Nashik,Candidate 18-3,IND,Other,3,29810.0,12.99,359214,63.89,General
+Maharashtra,2024,Kolhapur North,Kolhapur,Candidate 20-3,VBA,Other,3,19871.0,16.35,235116,51.68,SC
+Maharashtra,2019,Kalyan West,Thane,Candidate 09-1,SHS,Mahayuti,1,77387.0,46.98,277217,59.42,General
+Maharashtra,2019,Nashik East,Nashik,Candidate 19-3,MNS,Other,3,15462.0,8.61,265929,,General
+Maharashtra,2019,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-1,NCP(SP),MVA,1,137238.0,53.87,381998,66.69,General
+Maharashtra,2019,Sangli,Sangli,Candidate 22-1,NCP,Mahayuti,1,74069.0,55.35,211985,63.13,General
+Maharashtra,2019,Nagpur South West,Nagpur,Candidate 15-3,IND,Other,3,12034.0,9.68,196631,63.23,General
+Maharashtra,2019,Thane,Thane,Candidate 07-2,SHS,Mahayuti,2,54324.0,36.93,284536,51.7,General
+Maharashtra,2019,Andheri East,Mumbai Suburban,Candidate 03-1,SHS,Mahayuti,1,102854.0,50.73,356347,56.9,General
+Maharashtra,2019,Nashik East,Nashik,Candidate 19-2,SHS,Mahayuti,2,66288.0,36.91,265929,67.54,General
+Maharashtra,2024,Dahisar,Mumbai Suburban,Candidate 02-1,INC,MVA,1,53889.0,43.48,200242,61.9,General
+Maharashtra,2019,Borivali,Mumbai Suburban,Candidate 01-1,BJP,Mahayuti,1,62851.0,54.03,198742,58.53,General
+Maharashtra,2024,Nashik East,Nashik,Candidate 19-2,SHS,Mahayuti,2,62213.0,33.98,259798,70.48,General
+Maharashtra,2019,Satara,Satara,Candidate 23-3,VBA,Other,3,29291.0,16.71,251178,69.81,Open
+Maharashtra,2024,Sangli,Sangli,Candidate 22-2,NCP(SP),MVA,2,45841.0,40.27,221251,51.45,General
+Maharashtra,2019,Nagpur South West,Nagpur,Candidate 15-1,SHS,Mahayuti,1,63994.0,51.47,196631,63.23,General
+Maharashtra,2024,Hadapsar,Pune,Candidate 13-3,MNS,Other,3,29131.0,15.48,384782,48.9,General
+Maharashtra,2024,Dharavi,Mumbai City,Candidate 06-3,IND,Other,3,22848.0,13.06,249270,70.2,SC
+Maharashtra,2024,Borivali,Mumbai Suburban,Candidate 01-1,BJP,Mahayuti,1,73550.0,53.69,196643,69.66,General
+Maharashtra,2019,Mira Bhayandar,Thane,Candidate 08-3,VBA,Other,3,9313.0,8.82,189198,55.82,General
+Maharashtra,2024,Chhatrapati Sambhajinagar West,Chhatrapati Sambhajinagar,Candidate 24-2,BJP,Mahayuti,2,62794.0,36.9,322308,52.79,General
+Maharashtra,2024,Thane,Thane,Candidate 07-3,MNS,Other,3,12094.0,7.04,241898,71.01,General
+Maharashtra,2024,Pune Cantonment,Pune,Candidate 11-2,INC,MVA,2,41701.0,33.85,243457,50.61,General
+Maharashtra,2019,Satara,Satara,Candidate 23-2,INC,MVA,2,56734.0,32.36,251178,69.81,General
+Maharashtra,2019,Kalyan West,Thane,Candidate 09-2,SS(UBT),MVA,2,68328.0,41.48,277217,59.42,General
